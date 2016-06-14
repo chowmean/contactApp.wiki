@@ -6,8 +6,9 @@ This application if for managing your contacts online. We have a api that will c
 
 ### Features
 
-*    Add Contact[*]
-*    Delete Contact[*]
-*    Update Contact[*]
-*    List All Contact[*]
-*    Share Contact[ ]
+*    Add Contact
+*    Delete Contact
+*    Update Contact
+*    List All Contact
+*    Share Contact
+*    Pool Contact
